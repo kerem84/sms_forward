@@ -1,6 +1,8 @@
 # SMS Forward
 
 Android SMS yönlendirme uygulaması. Gelen SMS'leri kurallara göre filtreleyip Gmail üzerinden e-posta olarak iletir.
+<img width="374" height="791" alt="image" src="https://github.com/user-attachments/assets/10f341d6-f3eb-4c50-bcf5-333f59d26ab9" />
+
 
 ## Özellikler
 
